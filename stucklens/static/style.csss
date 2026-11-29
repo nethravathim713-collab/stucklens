@@ -1,0 +1,19 @@
+.stage-pill {
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  background-color: #e2e8f0;
+  color: #475569;
+  transition: all 0.2s ease;
+}
+
+.active-pill {
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.mastered-pill {
+  background-color: #059669;
+  color: #ffffff;
+  font-weight: 600;
+}
